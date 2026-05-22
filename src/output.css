@@ -327,6 +327,9 @@
   .p-\[15px\] {
     padding: 15px;
   }
+  .p-\[16px\] {
+    padding: 16px;
+  }
   .p-\[20px\] {
     padding: 20px;
   }
@@ -424,11 +427,6 @@
   .lg\:flex {
     @media (width >= 64rem) {
       display: flex;
-    }
-  }
-  .lg\:hidden {
-    @media (width >= 64rem) {
-      display: none;
     }
   }
   .lg\:hidden\! {
